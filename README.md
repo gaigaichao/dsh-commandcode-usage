@@ -29,7 +29,7 @@ dsh plugin --profile web add link:/path/to/dsh-commandcode-usage
 发布到 GitHub 后：
 
 ```bash
-dsh plugin --profile web add github:<you>/dsh-commandcode-usage
+dsh plugin --profile web add github:gaigaichao/dsh-commandcode-usage
 ```
 
 ## 配置
