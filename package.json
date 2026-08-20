@@ -9,6 +9,10 @@
     "./client": "./lib/client.js",
     "./package.json": "./package.json"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gaigaichao/dsh-commandcode-usage.git"
+  },
   "dsh": {
     "client": {
       "platform": "web",
