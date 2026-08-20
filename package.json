@@ -13,6 +13,7 @@
     "type": "git",
     "url": "git+https://github.com/gaigaichao/dsh-commandcode-usage.git"
   },
+  "author": "gaigaichao",
   "dsh": {
     "client": {
       "platform": "web",
