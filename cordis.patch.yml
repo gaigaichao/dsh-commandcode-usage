@@ -1,0 +1,7 @@
+# dsh-commandcode-usage bundle patch.
+# Installed via `dsh plugin --profile web add link:<path>`: the profile
+# auto-appends the package to dsh.profile.bundles and applies this layer,
+# mounting the plugin without manual cordis.patch.yml editing.
+- insert:
+    - id: commandcode-usage
+      name: dsh-commandcode-usage
