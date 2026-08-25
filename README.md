@@ -126,7 +126,7 @@ dsh plugin --profile web rm dsh-commandcode-usage
 ```
 dsh-commandcode-usage/
 ├── lib/
-│   ├── index.js      # Host 半：解析 key → 调用量 API → 60s 缓存，暴露 commandcodeUsage + opencodeUsage 两个 Typert Remote 服务
+│   ├── index.js      # Host 半：解析 key → 调用量 API → 60s 缓存，暴露 commandcodeUsageV2 + opencodeUsage 两个 Typert Remote 服务
 │   └── client.js     # Client 半：输入框圆环 + 悬浮提示 + 明细面板 + provider 感知切换（React，ModuleLoader 模块）
 ├── cordis.patch.yml  # bundle 挂载层
 ├── package.json      # 插件清单（dsh.client / dsh.bundle 声明）
